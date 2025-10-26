@@ -1,0 +1,232 @@
+/* reset ค่า */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #FFECC0;
+}
+
+/* พื้นที่ใส่ของเนื้อหา */
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+/* --- Navbar (Responsive Toggle) --- */
+
+.navbar {
+    background: #333;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-list li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+}
+
+.nav-list li a:hover {
+    background-color: #575757;
+}
+
+/* Hamburger Menu Icon */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: #fff;
+    margin: 4px 0;
+    transition: 0.4s;
+}
+
+
+.profile-container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* รูปภาพโปรไฟล์วงกลม */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+    color: #000;
+}
+
+
+
+/* คำแนะนำสั้นๆ */
+.bio {
+    font-style: italic;
+    color: #555;
+    margin-top: 15px;
+    padding: 10px;
+    border-left: 3px solid #B95E82;
+    background-color: #f9f9f9;
+}
+
+
+/* --- Content Sections --- */
+
+.content-section {
+    padding: 40px 0;
+}
+
+.content-section h2 {
+    font-size: 2rem;
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* รายการทั่วไป */
+ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+
+/* Ordered List */
+.contact-list {
+    list-style: none;
+    margin-left: 0;
+    padding: 10px 0;
+}
+
+.contact-list li {
+    margin-bottom: 15px;
+    padding-left: 25px;
+    position: relative;
+    border-left: 3px solid #B95E82;
+}
+
+/* รูป @ แทน */
+.at-symbol {
+    height: 28px;
+    vertical-align: middle;
+    margin: 0 2px;
+}
+
+/* เส้นแบ่ง */
+hr {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+    margin: 20px 0;
+}
+
+/* --- Footer --- */
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    /* Navbar & Hamburger icon */
+    .menu-toggle {
+        display: flex;
+        position: absolute;
+        right: 20px;
+        top: 15px;
+    }
+
+    /* ซ่อนเมนู */
+    .nav-list {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+        background: #333;
+        position: absolute;
+        top: 50px;
+        left: 0;
+        z-index: 999;
+        padding: 10px 0;
+    }
+
+    /* เมนู Hamburger */
+    .nav-list.active {
+        display: flex;
+    }
+
+    .nav-list li {
+        margin: 5px 0;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .brand {
+        margin-right: auto;
+    }
+
+
+    /* ขนาดตัวอักษรบนมือถือ */
+    h1 {
+        font-size: 2rem;
+    }
+
+    .content-section h2 {
+        font-size: 1.5rem;
+    }
+}

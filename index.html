@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="brand">My Resume</a>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-list" id="nav-list">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="profile-container">
+            <img src="Lord of the Mysteries_Gif.gif" alt="รูปโปรไฟล์" class="profile-pic">
+            <h1>ชื่อ-นามสกุล: นพวรรณ อังคตรีรัตน์</h1>
+            <p>สาขาวิชา: <em>วิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์</em></p>
+            <p>คณะ: คณะวิศวกรรมศาสตร์</p>
+            <p>สถาบันฯ: <a href="http://pim.ac.th" target="_blank">สถาบันการจัดการปัญญาภิวัฒน์ (PIM)</a></p>
+
+            <hr>
+            <p class="bio">
+                นักศึกษาที่กำลังศึกษาเรียนรู้ด้านวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์
+                มีความสนใจพิเศษในการพัฒนาเว็บและปัญญาประดิษฐ์
+                เพื่อที่จะนำความรู้ไปประยุกต์ใช้ในการสร้างสรรค์นวัตกรรมใหม่ ๆ
+            </p>
+        </div>
+    </header>
+
+
+
+    <main class="container">
+        <section id="about" class="content-section">
+            <h2>เกี่ยวกับตัวฉัน (About Me)</h2>
+            <p>
+                นักศึกษาชั้นปีที่ 2 สาขาวิชา วิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์ (CAI) 
+                คณะวิศวกรรมศาสตร์ สถาบันการจัดการปัญญาภิวัฒน์ (PIM) 
+                กำลังเรียนรู้การเขียนพัฒนาเว็บไซต์ และการสร้างฐานข้อมูล
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="education" class="content-section">
+            <h2>การศึกษา (Education)</h2>
+            <ul>
+                <li>
+                    <strong>2567 - ปัจจุบัน</strong>
+                    <br>สถาบันการจัดการปัญญาภิวัฒน์ (PIM)
+                    <br>สาขาวิชา: วิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์
+                </li>
+                <br>
+                <li>
+                    <strong>2564 - 2566</strong>
+                    <br>โรงเรียนพรหมานุสรณ์จังหวัดเพชรบุรี
+                    <br>สาย: วิทย์-คณิต
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+
+        <section id="skills" class="content-section">
+            <h2>ทักษะ (Skills)</h2>
+            <ul>
+                <li>ภาษาโปรแกรม: HTML, CSS, Java (พื้นฐาน)</li>
+                <li>ฐานข้อมูล: SQL (พื้นฐาน)</li>
+                <li>เครื่องมือ: Visual Studio Code, GitHub, Apache NetBeans</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="other" class="content-section">
+            <h2>อื่น ๆ (Other)</h2>
+            <p>
+                ความสนใจส่วนตัว: การอ่านนวนิยาย, การดูอนิเมะ, การฟังเพลง และการอ่านการ์ตูน
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="contact" class="content-section">
+            <h2>ช่องทางติดต่อ (Contact)</h2>
+            <ol class="contact-list">
+                <li>อีเมล: <img src="Screenshot 2025-10-26 174909.png" alt="@" class="at-symbol">
+                    
+                </li>
+                <li>เบอร์โทรศัพท์: 08X-XXX-7463</li>
+                <li>ที่อยู่: ยูนิต 2 ถนนแดฟโฟดิล เมืองทิงเกน อาณาจักรโลเอน</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Noppawan Aungkatreerat | HTML & CSS</p>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu').addEventListener('click', function () {
+            document.getElementById('nav-list').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+    </script>
+
+</body>
+
+</html>
